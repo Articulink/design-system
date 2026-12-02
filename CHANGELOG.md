@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- **Confetti (board v15, owner 2026-12-01):** `.bg-shape-tile` is the new
+  tile: 75 one-size shapes in the mark's three colours (yellow, cyan,
+  pink), evenly spaced and wrapping seamlessly, so no clumps or holes.
+  It is drawn at least 480px tall (was 747px), so a phone shows the same
+  density as a desktop. Orange, green and violet stay for illustration.
+  The platform's `scripts/confetti_tile.py` makes it.
 - **CI:** GitHub Actions runs the unit and accessibility tests on every
   pull request and push to `main` (`.github/workflows/ci.yml`), from a
   committed `package-lock.json` (`npm ci`). The lockfile is for this repo's
