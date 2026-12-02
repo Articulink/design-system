@@ -74,7 +74,7 @@ table in the changelog maps each to its token.
 | `navy` (`foreground`) | `#002D59` | Ink and the dark surface |
 | `surface-subtle` / `surface-tint` | `#F7FBFF` / `#E6F2FF` | Alternating section backgrounds, icon tiles |
 | `yellow` / `cyan` / `pink` | `#FEDE01` / `#00F0FD` / `#FF0095` | Signature accents (the mark's bars). Fills only, never text; text on them is `navy`. One yellow button per view |
-| `orange` / `green` / `violet` | `#FE7100` / `#01FF79` / `#C592FF` | Confetti and illustration ONLY. Never on UI |
+| `orange` / `green` / `violet` | `#FE7100` / `#01FF79` / `#C592FF` | Illustration ONLY (since board v15 the confetti uses the mark's yellow, cyan and pink). Never on UI |
 | `text-secondary` / `text-muted` | `#014079` / `#4E6A8C` | Secondary and muted text (4.5:1+ on white and tints) |
 | `border` / `border-control` | `#E6F2FF` / `#5E80A8` | Decorative borders / control borders (3:1) |
 
